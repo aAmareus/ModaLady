@@ -2,21 +2,22 @@
   "name": "server",
   "version": "1.0.0",
   "description": "functional API to handle everything",
-  "main": "index.js",
-  "scripts": {
-    "start": "nodemon index.js",
-    "test": "test"
+  "homepage": "https://github.com/aAmareus/ModaLady#readme",
+  "bugs": {
+    "url": "https://github.com/aAmareus/ModaLady/issues"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aAmareus/ModaLady.git"
   },
-  "author": "aAmareus",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/aAmareus/ModaLady/issues"
+  "author": "aAmareus",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "test": "test"
   },
-  "homepage": "https://github.com/aAmareus/ModaLady#readme",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",

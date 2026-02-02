@@ -1,6 +1,6 @@
-import mongoose from 'mongoose'
+require('mongoose')
 
-export const connectionDB = async () => {
+const connectionDB = async () => {
     // send a connection to the database
     try {
         await mongoose.connect(process.env.MONGO_URI)
@@ -11,3 +11,5 @@ export const connectionDB = async () => {
         throw new Error('Database connection failed')
     }
 }
+
+module.exports = connectionDB;
